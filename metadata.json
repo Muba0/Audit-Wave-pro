@@ -1,0 +1,7 @@
+{
+  "name": "AuditWave AI - Mystery Shopping Auditor",
+  "description": "Professional audio analysis platform for mystery shopping. It evaluates greetings, needs discovery, and sales tone using Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
